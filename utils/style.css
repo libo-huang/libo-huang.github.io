@@ -1915,7 +1915,7 @@ html[data-theme="dark"] #back-to-top {
 
     .sidebar-controls {
         justify-content: center;
-        margin: 0 auto 15px;
+        margin: 25px auto;
     }
 
 }
