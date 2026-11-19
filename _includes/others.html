@@ -8,7 +8,7 @@
         <span class="list-ellipsis" aria-hidden="true">&hellip;</span>
     </li>
     
-    <li><strong>{% if page.lang == 'zh-CN' %}会议领域主席 / 综合评审人）：{% else %}Conference Area Chair / Meta-Reviewer: {% endif %}</strong>
+    <li><strong>{% if page.lang == 'zh-CN' %}会议领域主席 / 综合评审人：{% else %}Conference Area Chair / Meta-Reviewer: {% endif %}</strong>
         ISCAS <span class="text-meta">(<a target="_blank" href="https://epapers2.org/iscas2027/ESR/login.php" rel="noopener noreferrer">2027</a>)</span>,
         ICML <span class="text-meta">(<a target="_blank" href="https://openreview.net/group?id=ICML.cc/2027/Conference/Area_Chairs" rel="noopener noreferrer">2027</a>)</span>,
         ICASSP <span class="text-meta">(<a target="_blank" href="https://cmsworkshops.com/ICASSP2027/Reviewers/ReviewSystem.asp" rel="noopener noreferrer">2027</a>)</span>,
@@ -188,7 +188,6 @@
             <span class="text-meta">（博士）</span>, -->
             <!-- <a href="https://github.com/liuruiqi0520" target="_blank" rel="noopener noreferrer">刘睿琦</a>
             <span class="text-meta">（博士）</span>, -->
-            刘超一<span class="text-meta">（博士）</span>、
             <a href="https://github.com/Itsnotbigdeal" target="_blank" rel="noopener noreferrer">王煜</a><span class="text-meta">（博士）</span>、
             <a href="https://scholar.google.com/citations?user=yZQPTxkAAAAJ" target="_blank" rel="noopener noreferrer">赵嘉瑞</a><span class="text-meta">（博士）</span>
         {% else %}
@@ -197,13 +196,23 @@
             <span class="text-meta">(Ph.D.)</span>, -->
             <!-- <a href="https://github.com/liuruiqi0520" target="_blank" rel="noopener noreferrer">Ruiqi Liu</a>
             <span class="text-meta">(Ph.D.)</span>, -->
-            Chaoyi Liu
-            <span class="text-meta">(Ph.D.)</span>,
             <a href="https://github.com/Itsnotbigdeal" target="_blank" rel="noopener noreferrer">Yu Wang</a>
             <span class="text-meta">(Ph.D.)</span>,
             <a href="https://scholar.google.com/citations?user=yZQPTxkAAAAJ" target="_blank" rel="noopener noreferrer">Jiarui Zhao</a>
             <span class="text-meta">(Ph.D.)</span>,
         
+        {% endif %}
+        <span class="list-ellipsis" aria-hidden="true">&hellip;</span>
+    </li>
+
+    <li>
+        {% if page.lang == 'zh-CN' %}
+        2022级：
+            刘超一<span class="text-meta">（博士）</span>
+        {% else %}
+        2022 Cohort:
+            Chaoyi Liu
+            <span class="text-meta">(Ph.D.)</span>
         {% endif %}
         <span class="list-ellipsis" aria-hidden="true">&hellip;</span>
     </li>
