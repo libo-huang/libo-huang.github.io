@@ -74,9 +74,14 @@ contacts:
     icon: fa-solid fa-house
     label_en: Homepage
     label_zh-CN: 个人主页
-    value_en: libo-huang.github.io
-    value_zh-CN: libo-huang.github.io
-    url: https://libo-huang.github.io/
+    value_en: >-
+      <a target="_blank" rel="noopener noreferrer" href="https://libo-huang.github.io/">libo-huang.github.io</a>
+      <br>
+      <a target="_blank" rel="noopener noreferrer" href="https://people.ucas.ac.cn/~huanglibo">people.ucas.ac.cn/~huanglibo</a>
+    value_zh-CN: >-
+      <a target="_blank" rel="noopener noreferrer" href="https://libo-huang.github.io/">libo-huang.github.io</a>
+      <br>
+      <a target="_blank" rel="noopener noreferrer" href="https://people.ucas.ac.cn/~huanglibo">people.ucas.ac.cn/~huanglibo</a>
   - key: email
     icon: fa-solid fa-envelope
     label_en: Email
