@@ -21,7 +21,17 @@
         <div class="contact-line" data-contact="{{ contact.key }}" data-label="{{ contact[label_key] }}">
             <i class="{{ contact.icon }} fa-fw icon-fixed" aria-hidden="true"></i>
             {% if contact.key == 'email' %}
-            <span class="email-protect" data-user="huanglibo" data-domain="ict.ac.cn"></span>
+            <span class="contact-text">
+                <span class="email-protect"
+                    data-user="huanglibo"
+                    data-domain="ict.ac.cn">
+                </span>
+                <br>
+                <span class="email-protect"
+                    data-user="www.huanglibo"
+                    data-domain="gmail.com">
+                </span>
+            </span>
             {% elsif contact.key == 'wechat' %}
             <button class="wechat-hover" type="button" aria-expanded="false" aria-controls="wechat-qr">
                 {{ contact[value_key] }}
@@ -44,7 +54,7 @@
             <span><strong>{{ locale.recruitment1_title }}</strong><small>{{ locale.recruitment1_summary }}</small></span>
         </summary>
         <div class="recruitment-content">
-            <p>{{ locale.recruitment1_body }}<span class="email-protect" data-user="huanglibo" data-domain="ict.ac.cn"></span>{% if page.lang == 'zh-CN' %}(有文章发表经验者优先)。{% else %} (Publications are a plus).{% endif %}</p>
+            <p>{{ locale.recruitment1_body }}<span class="email-protect" data-user="huanglibo" data-domain="ict.ac.cn"></span>{% if page.lang == 'zh-CN' %}(有<strong>论文发表经验者</strong>优先)。{% else %} (Preference will be given to applicants who have <strong>prior publication experience</strong>).{% endif %}</p>
         </div>
     </details>
     <details class="recruitment-card" style="margin-top: 5px;">
@@ -53,7 +63,7 @@
             <span><strong>{{ locale.recruitment2_title }}</strong><small>{{ locale.recruitment2_summary }}</small></span>
         </summary>
         <div class="recruitment-content">
-            <p>{{ locale.recruitment2_body }}<span class="email-protect" data-user="huanglibo" data-domain="ict.ac.cn"></span>{% if page.lang == 'zh-CN' %}(有文章发表经验者优先)。{% else %} (Publications are a plus).{% endif %}</p>
+            <p>{{ locale.recruitment2_body }}<span class="email-protect" data-user="huanglibo" data-domain="ict.ac.cn"></span>{% if page.lang == 'zh-CN' %}(能稳定投入至少<strong>6个月</strong>，或有<strong>论文发表经验者</strong>优先。)。{% else %} (Preference will be given to applicants who can commit for at least <strong>six months</strong> or have <strong>prior publication experience</strong>).{% endif %}</p>
         </div>
     </details>
 
