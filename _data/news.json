@@ -1,6 +1,11 @@
 [
   {
     "more": false,
+    "html": "[2026.12] 2 papers accepted to AAAI 2027: <a target=\"_blank\" href=\"https://arxiv.org/pdf/2602.02107\" rel=\"noopener noreferrer\">Teacher-Guided Diffusion Student Knowledge Distillation for Visual Recognition</a>, <a target=\"_blank\" href=\"https://arxiv.org/pdf/2605.16003\" rel=\"noopener noreferrer\">Echo-Forcing: Lifecycle-Aware KV Memory Management for Interactive Autoregressive Long-Video Generation</a>. Congrats Yu, Mingqiang and Weilun!",
+    "html_zh": "[2026.12] 2篇论文被接收于 AAAI 2027：<a target=\"_blank\" href=\"https://arxiv.org/pdf/2602.02107\" rel=\"noopener noreferrer\">Teacher-Guided Diffusion Student Knowledge Distillation for Visual Recognition</a>、<a target=\"_blank\" href=\"https://arxiv.org/pdf/2605.16003\" rel=\"noopener noreferrer\">Echo-Forcing: Lifecycle-Aware KV Memory Management for Interactive Autoregressive Long-Video Generation</a>。祝贺王煜、明强、伟伦！"
+  },
+  {
+    "more": false,
     "html": "[2026.11] 1 paper accepted to TPAMI 2026: <a target=\"_blank\" href=\"https://github.com/winycg/cirkd\" rel=\"noopener noreferrer\"> CIRKDV2: Cross-Image Relational Knowledge Distillation with Contextual Modeling for Efficient Semantic Segmentation</a>. Congrats Chuanguang!",
     "html_zh": "[2026.11] 1篇论文被接收于 TPAMI 2026：<a target=\"_blank\" href=\"https://github.com/winycg/cirkd\" rel=\"noopener noreferrer\"> CIRKDV2: Cross-Image Relational Knowledge Distillation with Contextual Modeling for Efficient Semantic Segmentation</a>。祝贺传广！"
   }, 
@@ -11,7 +16,7 @@
   }, 
   {
     "more": false,
-    "html": "[2026.10] Served as the Review Committee Member for <a target=\"_blank\" href=\"https://epapers2.org/iscas2027/ESR/login.php\" rel=\"noopener noreferrer\">ISCAS 2027</a>.",
+    "html": "[2026.11] Served as the Review Committee Member for <a target=\"_blank\" href=\"https://epapers2.org/iscas2027/ESR/login.php\" rel=\"noopener noreferrer\">ISCAS 2027</a>.",
     "html_zh": "[2026.11] 担任 <a target=\"_blank\" href=\"https://epapers2.org/iscas2027/ESR/login.php\" rel=\"noopener noreferrer\">ISCAS 2027</a> 评审委员会委员。"
   }, 
   {
