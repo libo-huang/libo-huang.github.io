@@ -1,6 +1,11 @@
 [
   {
     "more": false,
+    "html": "[2026.12] Co-organized the IEEE CBMS 2027 Special Track on <a href=\"https://cbms2027-cal-bci.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">Continual and Adaptive Learning for Biomedical Signals and Medical AI</a>. Submissions are welcome! Deadline: <strong>20 January 2027</strong>.",
+    "html_zh": "[2026.12] 联合组织 IEEE CBMS 2027 专题“<a href=\"https://cbms2027-cal-bci.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">面向生物医学信号与医疗人工智能的持续与自适应学习</a>”，欢迎投稿！截稿日期：<strong>2027年1月20日</strong>。"
+  },
+  {
+    "more": false,
     "html": "[2026.12] 2 papers accepted to AAAI 2027: <a target=\"_blank\" href=\"https://arxiv.org/pdf/2602.02107\" rel=\"noopener noreferrer\">Teacher-Guided Diffusion Student Knowledge Distillation for Visual Recognition</a>, <a target=\"_blank\" href=\"https://arxiv.org/pdf/2605.16003\" rel=\"noopener noreferrer\">Echo-Forcing: Lifecycle-Aware KV Memory Management for Interactive Autoregressive Long-Video Generation</a>. Congrats Yu, Mingqiang and Weilun!",
     "html_zh": "[2026.12] 2篇论文被接收于 AAAI 2027：<a target=\"_blank\" href=\"https://arxiv.org/pdf/2602.02107\" rel=\"noopener noreferrer\">Teacher-Guided Diffusion Student Knowledge Distillation for Visual Recognition</a>、<a target=\"_blank\" href=\"https://arxiv.org/pdf/2605.16003\" rel=\"noopener noreferrer\">Echo-Forcing: Lifecycle-Aware KV Memory Management for Interactive Autoregressive Long-Video Generation</a>。祝贺王煜、明强、伟伦！"
   },
@@ -21,8 +26,8 @@
   }, 
   {
     "more": false,
-    "html": "[2026.11] Served as the Topic Editor for the <em>Frontiers in Robotics and AI</em> Research Topic <a target=\"_blank\" href=\"https://www.frontiersin.org/research-topics/88254/integrating-world-models-and-continual-learning-for-long-term-robot-autonomy\" rel=\"noopener noreferrer\">Integrating world models and continual learning for long-term robot autonomy</a>. Submissions are welcome!",
-    "html_zh": "[2026.11] 担任 <em>Frontiers in Robotics and AI</em> 专题“<a target=\"_blank\" href=\"https://www.frontiersin.org/research-topics/88254/integrating-world-models-and-continual-learning-for-long-term-robot-autonomy\" rel=\"noopener noreferrer\">融合世界模型与持续学习，实现机器人长期自主运行</a>”的专题编辑，欢迎投稿！"
+    "html": "[2026.11] Served as the Topic Editor for the <em>Frontiers in Robotics and AI</em> Research Topic <a target=\"_blank\" href=\"https://www.frontiersin.org/research-topics/88254/integrating-world-models-and-continual-learning-for-long-term-robot-autonomy\" rel=\"noopener noreferrer\">Integrating world models and continual learning for long-term robot autonomy</a>. Submissions are welcome! Deadline: <strong>18 May 2027</strong>.",
+    "html_zh": "[2026.11] 担任 <em>Frontiers in Robotics and AI</em> 专题“<a target=\"_blank\" href=\"https://www.frontiersin.org/research-topics/88254/integrating-world-models-and-continual-learning-for-long-term-robot-autonomy\" rel=\"noopener noreferrer\">融合世界模型与持续学习，实现机器人长期自主运行</a>”的专题编辑，欢迎投稿！截稿日期：<strong>2027年5月18日</strong>。"
   },
   {
     "more": false,
