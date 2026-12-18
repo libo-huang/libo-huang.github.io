@@ -16,13 +16,13 @@
   },
   {
     "more": false,
-    "html": "[2026.11] 1 paper accepted to TPAMI 2026: <a target=\"_blank\" href=\"https://github.com/winycg/cirkd\" rel=\"noopener noreferrer\"> CIRKDV2: Cross-Image Relational Knowledge Distillation with Contextual Modeling for Efficient Semantic Segmentation</a>. Congrats Chuanguang!",
-    "html_zh": "[2026.11] 1篇论文被接收于 TPAMI 2026：<a target=\"_blank\" href=\"https://github.com/winycg/cirkd\" rel=\"noopener noreferrer\"> CIRKDV2: Cross-Image Relational Knowledge Distillation with Contextual Modeling for Efficient Semantic Segmentation</a>。祝贺传广！"
+    "html": "[2026.11] 1 paper accepted to IEEE Transactions on Pattern Analysis and Machine Intelligence 2026: <a target=\"_blank\" href=\"https://github.com/winycg/cirkd\" rel=\"noopener noreferrer\"> CIRKDV2: Cross-Image Relational Knowledge Distillation with Contextual Modeling for Efficient Semantic Segmentation</a>. Congrats Chuanguang!",
+    "html_zh": "[2026.11] 1篇论文被接收于 IEEE Transactions on Pattern Analysis and Machine Intelligence 2026：<a target=\"_blank\" href=\"https://github.com/winycg/cirkd\" rel=\"noopener noreferrer\"> CIRKDV2: Cross-Image Relational Knowledge Distillation with Contextual Modeling for Efficient Semantic Segmentation</a>。祝贺传广！"
   }, 
   {
     "more": false,
-    "html": "[2026.11] 1 paper accepted to TCSVT 2026: <a target=\"_blank\" href=\"https://arxiv.org/abs/2503.22175\" rel=\"noopener noreferrer\"> Efficient Continual Learning via Frequency Decomposition and Integration</a>. Congrats Ruiqi!",
-    "html_zh": "[2026.11] 1篇论文被接收于 TCSVT 2026：<a target=\"_blank\" href=\"https://arxiv.org/abs/2503.22175\" rel=\"noopener noreferrer\"> Efficient Continual Learning via Frequency Decomposition and Integration</a>。祝贺睿琦！"
+    "html": "[2026.11] 1 paper accepted to IEEE Transactions on Circuits and Systems for Video Technology 2026: <a target=\"_blank\" href=\"https://arxiv.org/abs/2503.22175\" rel=\"noopener noreferrer\"> Efficient Continual Learning via Frequency Decomposition and Integration</a>. Congrats Ruiqi!",
+    "html_zh": "[2026.11] 1篇论文被接收于 IEEE Transactions on Circuits and Systems for Video Technology 2026：<a target=\"_blank\" href=\"https://arxiv.org/abs/2503.22175\" rel=\"noopener noreferrer\"> Efficient Continual Learning via Frequency Decomposition and Integration</a>。祝贺睿琦！"
   }, 
   {
     "more": false,
@@ -35,97 +35,97 @@
     "html_zh": "[2026.11] 担任 <em>Frontiers in Robotics and AI</em> 专题“<a target=\"_blank\" href=\"https://www.frontiersin.org/research-topics/88254/integrating-world-models-and-continual-learning-for-long-term-robot-autonomy\" rel=\"noopener noreferrer\">融合世界模型与持续学习，实现机器人长期自主运行</a>”的专题编辑，欢迎投稿！截稿日期：<strong>2027年5月18日</strong>。"
   },
   {
-    "more": false,
-    "html": "[2026.10] 1 paper accepted to EAAI 2026: <a target=\"_blank\" href=\"https://www.sciencedirect.com/science/article/pii/S0952197626028769\" rel=\"noopener noreferrer\"> Holistic Representation Retrieval for Lead Frame Drawings via Dual Coding of Drawing Exchange Format</a>. Congrats Guoxin!",
-    "html_zh": "[2026.10] 1篇论文被接收于 EAAI 2026：<a target=\"_blank\" href=\"https://www.sciencedirect.com/science/article/pii/S0952197626028769\" rel=\"noopener noreferrer\"> Holistic Representation Retrieval for Lead Frame Drawings via Dual Coding of Drawing Exchange Format</a>。祝贺国鑫！"
+    "more": true,
+    "html": "[2026.10] 1 paper accepted to Engineering Applications of Artificial Intelligence 2026: <a target=\"_blank\" href=\"https://www.sciencedirect.com/science/article/pii/S0952197626028769\" rel=\"noopener noreferrer\"> Holistic Representation Retrieval for Lead Frame Drawings via Dual Coding of Drawing Exchange Format</a>. Congrats Guoxin!",
+    "html_zh": "[2026.10] 1篇论文被接收于 Engineering Applications of Artificial Intelligence 2026：<a target=\"_blank\" href=\"https://www.sciencedirect.com/science/article/pii/S0952197626028769\" rel=\"noopener noreferrer\"> Holistic Representation Retrieval for Lead Frame Drawings via Dual Coding of Drawing Exchange Format</a>。祝贺国鑫！"
   }, 
   {
-    "more": false,
+    "more": true,
     "html": "[2026.10] Served as the Area Chair for <a target=\"_blank\" href=\"https://openreview.net/group?id=ICML.cc/2027/Conference/Area_Chairs\" rel=\"noopener noreferrer\">ICML 2027</a> and <a target=\"_blank\" href=\"https://cmsworkshops.com/ICASSP2027/Reviewers/ReviewSystem.asp\" rel=\"noopener noreferrer\">ICASSP 2027</a>.",
     "html_zh": "[2026.10] 担任 <a target=\"_blank\" href=\"https://openreview.net/group?id=ICML.cc/2027/Conference/Area_Chairs\" rel=\"noopener noreferrer\">ICML 2027</a> 和<a target=\"_blank\" href=\"https://cmsworkshops.com/ICASSP2027/Reviewers/ReviewSystem.asp\" rel=\"noopener noreferrer\">ICASSP 2027</a> 领域主席。"
   }, 
   {
-    "more": false,
+    "more": true,
     "html": "[2026.10] Recognized as <a target=\"_blank\" href=\"https://neurips.cc/reviewers/reviewer-letters?conference=2026&reviewer=121226\" rel=\"noopener noreferrer\">NeurIPS 2026 Top Area Chair</a>.",
     "html_zh": "[2026.10] 获评 <a target=\"_blank\" href=\"https://neurips.cc/reviewers/reviewer-letters?conference=2026&reviewer=121226\" rel=\"noopener noreferrer\">NeurIPS 2026 优秀领域主席</a>。"
   },
   {
-    "more": false,
-    "html": "[2026.10] 1 paper accepted to RA-L 2026: <a target=\"_blank\" href=\"https://arxiv.org/abs/2607.11638\" rel=\"noopener noreferrer\"> DA-Nav: Direction-Aware City-Scale Vision-Language Navigation</a>. Congrats Ye!",
-    "html_zh": "[2026.10] 1篇论文被接收于 RA-L 2026：<a target=\"_blank\" href=\"https://arxiv.org/abs/2607.11638\" rel=\"noopener noreferrer\"> DA-Nav: Direction-Aware City-Scale Vision-Language Navigation</a>。祝贺袁野！"
+    "more": true,
+    "html": "[2026.10] 1 paper accepted to IEEE Robotics and Automation Letters 2026: <a target=\"_blank\" href=\"https://arxiv.org/abs/2607.11638\" rel=\"noopener noreferrer\"> DA-Nav: Direction-Aware City-Scale Vision-Language Navigation</a>. Congrats Ye!",
+    "html_zh": "[2026.10] 1篇论文被接收于 IEEE Robotics and Automation Letters 2026：<a target=\"_blank\" href=\"https://arxiv.org/abs/2607.11638\" rel=\"noopener noreferrer\"> DA-Nav: Direction-Aware City-Scale Vision-Language Navigation</a>。祝贺袁野！"
   },
   {
-    "more": false,
+    "more": true,
     "html": "[2026.09] 1 paper accepted to NeurIPS 2026 <span class=\"text-accent\">as spotlight</span>: <a target=\"_blank\" href=\"https://arxiv.org/pdf/2609.33518\" rel=\"noopener noreferrer\">SceneScaffold: Active Scene-State Construction for Unified 3D Scene Understanding</a>. Congrats Xiangqi!",
     "html_zh": "[2026.09] 1篇论文被接收于 NeurIPS 2026 <span class=\"text-accent\">Spotlight</span>：<a target=\"_blank\" href=\"https://arxiv.org/pdf/2609.33518\" rel=\"noopener noreferrer\">SceneScaffold: Active Scene-State Construction for Unified 3D Scene Understanding</a>。祝贺祥琦！"
   },
   {
-    "more": false,
+    "more": true,
     "html": "[2026.09] Served as the Area Chair for <a target=\"_blank\" href=\"https://openreview.net/group?id=ICLR.cc/2027/Conference/Area_Chairs\" rel=\"noopener noreferrer\">ICLR 2027</a> and <a target=\"_blank\" href=\"https://openreview.net/group?id=aistats.org/AISTATS/2027/Conference/Area_Chairs\" rel=\"noopener noreferrer\">AISTATS 2027</a>.",
     "html_zh": "[2026.09] 担任 <a target=\"_blank\" href=\"https://openreview.net/group?id=ICLR.cc/2027/Conference/Area_Chairs\" rel=\"noopener noreferrer\">ICLR 2027</a> 和<a target=\"_blank\" href=\"https://openreview.net/group?id=aistats.org/AISTATS/2027/Conference/Area_Chairs\" rel=\"noopener noreferrer\">AISTATS 2027</a> 领域主席。"
   },
   {
-    "more": false,
+    "more": true,
     "html": "[2026.08] Served as the Meta Reviewer for <a target=\"_blank\" href=\"https://cmt3.research.microsoft.com/MMAsia2026/Submission/MetaReview\" rel=\"noopener noreferrer\">MMAsia 2026</a>.",
     "html_zh": "[2026.08] 担任 <a target=\"_blank\" href=\"https://cmt3.research.microsoft.com/MMAsia2026/Submission/MetaReview\" rel=\"noopener noreferrer\">MMAsia 2026</a> 领域主席。"
   },
   {
-    "more": false,
+    "more": true,
     "html": "[2026.08] 1 paper accepted to The Innovation 2026: <a target=\"_blank\" href=\"https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00277-8\" rel=\"noopener noreferrer\">AI for Science: Progress, Challenges, and Perspectives</a>.",
     "html_zh": "[2026.08] 1篇论文被接收于 The Innovation 2026：<a target=\"_blank\" href=\"https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00277-8\" rel=\"noopener noreferrer\">AI for Science: Progress, Challenges, and Perspectives</a>。"
   },
   {
-    "more": false,
-    "html": "[2026.08] 1 paper accepted to IEEE TPAMI 2026: <a target=\"_blank\" href=\"https://ieeexplore.ieee.org/document/11646999\" rel=\"noopener noreferrer\">S<sup>2</sup>Q-VDiT<sup>+</sup>: Accurate Quantized Video Diffusion Transformer with Multi-Resolution Sampling and Structural Distillation</a>. Congrats Weilun!",
-    "html_zh": "[2026.08] 1篇论文被接收于 IEEE TPAMI 2026：<a target=\"_blank\" href=\"https://ieeexplore.ieee.org/document/11646999\" rel=\"noopener noreferrer\">S<sup>2</sup>Q-VDiT<sup>+</sup>: Accurate Quantized Video Diffusion Transformer with Multi-Resolution Sampling and Structural Distillation</a>。祝贺伟伦！"
+    "more": true,
+    "html": "[2026.08] 1 paper accepted to IEEE Transactions on Pattern Analysis and Machine Intelligence 2026: <a target=\"_blank\" href=\"https://ieeexplore.ieee.org/document/11646999\" rel=\"noopener noreferrer\">S<sup>2</sup>Q-VDiT<sup>+</sup>: Accurate Quantized Video Diffusion Transformer with Multi-Resolution Sampling and Structural Distillation</a>. Congrats Weilun!",
+    "html_zh": "[2026.08] 1篇论文被接收于 IEEE Transactions on Pattern Analysis and Machine Intelligence 2026：<a target=\"_blank\" href=\"https://ieeexplore.ieee.org/document/11646999\" rel=\"noopener noreferrer\">S<sup>2</sup>Q-VDiT<sup>+</sup>: Accurate Quantized Video Diffusion Transformer with Multi-Resolution Sampling and Structural Distillation</a>。祝贺伟伦！"
   },
   {
-    "more": false,
+    "more": true,
     "html": "[2026.07] 1 paper accepted to ACMMM 2026: MorphDreamer: Progressive Particle Splitting for Weighted Entropy Regularized Variational Text-to-3D Generation. Congrats Yingmei!",
     "html_zh": "[2026.07] 1篇论文被接收于 ACMMM 2026：MorphDreamer: Progressive Particle Splitting for Weighted Entropy Regularized Variational Text-to-3D Generation。祝贺英美！"
   },
   {
-    "more": false,
+    "more": true,
     "html": "[2026.06] Recognized as <a target=\"_blank\" href=\"https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf#page=10\" rel=\"noopener noreferrer\">CVPR 2026 Outstanding Reviewer</a>.",
     "html_zh": "[2026.06] 获评 <a target=\"_blank\" href=\"https://media.eventhosts.cc/Conferences/CVPR2026/CVPR_main_conf_2026_15.pdf#page=10\" rel=\"noopener noreferrer\">CVPR 2026 杰出审稿人</a>。"
   },
   {
-    "more": false,
+    "more": true,
     "html": "[2026.06] Served as the Area Chair for <a target=\"_blank\" href=\"https://cmt3.research.microsoft.com/IJCNN2027/Submission/MetaReview\" rel=\"noopener noreferrer\">IJCNN 2027</a>.",
     "html_zh": "[2026.06] 担任 <a target=\"_blank\" href=\"https://cmt3.research.microsoft.com/IJCNN2027/Submission/MetaReview\" rel=\"noopener noreferrer\">IJCNN 2027</a> 领域主席。"
   },
   {
-    "more": false,
-    "html": "[2026.05] 1 paper accepted to IEEE TPAMI 2026: <a target=\"_blank\" href=\"https://ieeexplore.ieee.org/abstract/document/11552026\" rel=\"noopener noreferrer\">MPQ-DMv2: Flexible Residual Mixed Precision Quantization for Low-Bit Diffusion Models with Temporal Distillation</a>. Congrats Weilun!",
-    "html_zh": "[2026.05] 1篇论文被接收于 IEEE TPAMI 2026：<a target=\"_blank\" href=\"https://ieeexplore.ieee.org/abstract/document/11552026\" rel=\"noopener noreferrer\">MPQ-DMv2: Flexible Residual Mixed Precision Quantization for Low-Bit Diffusion Models with Temporal Distillation</a>。祝贺伟伦！"
+    "more": true,
+    "html": "[2026.05] 1 paper accepted to IEEE Transactions on Pattern Analysis and Machine Intelligence 2026: <a target=\"_blank\" href=\"https://ieeexplore.ieee.org/abstract/document/11552026\" rel=\"noopener noreferrer\">MPQ-DMv2: Flexible Residual Mixed Precision Quantization for Low-Bit Diffusion Models with Temporal Distillation</a>. Congrats Weilun!",
+    "html_zh": "[2026.05] 1篇论文被接收于 IEEE Transactions on Pattern Analysis and Machine Intelligence 2026：<a target=\"_blank\" href=\"https://ieeexplore.ieee.org/abstract/document/11552026\" rel=\"noopener noreferrer\">MPQ-DMv2: Flexible Residual Mixed Precision Quantization for Low-Bit Diffusion Models with Temporal Distillation</a>。祝贺伟伦！"
   },
   {
-    "more": false,
+    "more": true,
     "html": "[2026.05] 1 paper accepted to KDD 2026: <a target=\"_blank\" href=\"https://dl.acm.org/doi/10.1145/3770855.3817682\" rel=\"noopener noreferrer\">PrePrompt: Predictive Prompting for Class Incremental Learning</a>.",
     "html_zh": "[2026.05] 1篇论文被接收于 KDD 2026：<a target=\"_blank\" href=\"https://dl.acm.org/doi/10.1145/3770855.3817682\" rel=\"noopener noreferrer\">PrePrompt: Predictive Prompting for Class Incremental Learning</a>。"
   },
   {
-    "more": false,
+    "more": true,
     "html": "[2026.05] 2 papers accepted to ICML 2026: <a target=\"_blank\" href=\"https://openreview.net/pdf?id=MItmwRV0l2\" rel=\"noopener noreferrer\">WorldCache: Accelerating World Models for Free via Heterogeneous Token Caching</a>, <a target=\"_blank\" href=\"https://openreview.net/pdf?id=2kKk6W6oOF\" rel=\"noopener noreferrer\">Fast-SAM3D: 3Dfy Anything in Images but Faster</a>. Congrats Weilun, Mingqiang, and Guoxin!",
     "html_zh": "[2026.05] 2篇论文被接收于 ICML 2026：<a target=\"_blank\" href=\"https://openreview.net/pdf?id=MItmwRV0l2\" rel=\"noopener noreferrer\">WorldCache: Accelerating World Models for Free via Heterogeneous Token Caching</a>、<a target=\"_blank\" href=\"https://openreview.net/pdf?id=2kKk6W6oOF\" rel=\"noopener noreferrer\">Fast-SAM3D: 3Dfy Anything in Images but Faster</a>。祝贺伟伦、明强、国鑫！"
   },
   {
-    "more": false,
+    "more": true,
     "html": "[2026.04] Served as the Area Chair for <a target=\"_blank\" href=\"https://openreview.net/group?id=NeurIPS.cc/2026/Conference/Area_Chairs\" rel=\"noopener noreferrer\">NeurIPS 2026</a> and <a target=\"_blank\" href=\"https://openreview.net/group?id=IEEE.org/MLSP/2026/Area_Chairs\" rel=\"noopener noreferrer\">IEEE MLSP 2026</a>.",
     "html_zh": "[2026.04] 担任 <a target=\"_blank\" href=\"https://openreview.net/group?id=NeurIPS.cc/2026/Conference/Area_Chairs\" rel=\"noopener noreferrer\">NeurIPS 2026</a> 和 <a target=\"_blank\" href=\"https://openreview.net/group?id=IEEE.org/MLSP/2026/Area_Chairs\" rel=\"noopener noreferrer\">IEEE MLSP 2026</a> 领域主席。"
   },
   {
-    "more": false,
+    "more": true,
     "html": "[2026.03] 1 paper accepted to ICME 2026: <a target=\"_blank\" href=\"https://arxiv.org/pdf/2606.27410\" rel=\"noopener noreferrer\">DFM: Difference Feature Modeling with Text-Guided Gated Contrastive Loss for Remote Sensing Image Change Captioning</a>. Congrats Yelin!",
     "html_zh": "[2026.03] 1篇论文被接收于 ICME 2026：<a target=\"_blank\" href=\"https://arxiv.org/pdf/2606.27410\" rel=\"noopener noreferrer\">DFM: Difference Feature Modeling with Text-Guided Gated Contrastive Loss for Remote Sensing Image Change Captioning</a>。祝贺叶琳！"
   },
   {
-    "more": false,
+    "more": true,
     "html": "[2026.02] 4 papers accepted to CVPR 2026: (1) <a target=\"_blank\" href=\"https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_Representation-Steered_Incremental_Adapter-Tuning_for_Class-Incremental_Learning_with_Pre-Trained_Models_CVPR_2026_paper.pdf\" rel=\"noopener noreferrer\">Representation-Steered Incremental Adapter-Tuning for Class-Incremental Learning with Pre-Trained Models</a>, (2) <a target=\"_blank\" href=\"https://openaccess.thecvf.com/content/CVPR2026/papers/Tang_EfficientVPR_Toward_Efficient_Visual_Place_Recognition_via_Scene-Aware_Prompt_Tuning_CVPR_2026_paper.pdf\" rel=\"noopener noreferrer\">EfficientVPR: Toward Efficient Visual Place Recognition via Scene-Aware Prompt Tuning and Adaptive Feature Enhancement</a>, (3) <a target=\"_blank\" href=\"https://openaccess.thecvf.com/content/CVPR2026/papers/An_Parameterized_Prompt_for_Incremental_Object_Detection_CVPR_2026_paper.pdf\" rel=\"noopener noreferrer\">Parameterized Prompt for Incremental Object Detection</a>, (4) <a target=\"_blank\" href=\"https://openaccess.thecvf.com/content/CVPR2026F/papers/Ma_Distilling_Out-of-Distribution_Knowledge_from_Large_Language_Models_for_CLIP_Generalization_CVPRF_2026_paper.pdf\" rel=\"noopener noreferrer\">Distilling Out-of-Distribution Knowledge from Large Language Models for CLIP Generalization</a> [findings workshop]. Congrats Jiarui, Wenjing, Zijia, and Qiji!",
     "html_zh": "[2026.02] 4篇论文被接收于 CVPR 2026：（1）<a target=\"_blank\" href=\"https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_Representation-Steered_Incremental_Adapter-Tuning_for_Class-Incremental_Learning_with_Pre-Trained_Models_CVPR_2026_paper.pdf\" rel=\"noopener noreferrer\">Representation-Steered Incremental Adapter-Tuning for Class-Incremental Learning with Pre-Trained Models</a>、（2） <a target=\"_blank\" href=\"https://openaccess.thecvf.com/content/CVPR2026/papers/Tang_EfficientVPR_Toward_Efficient_Visual_Place_Recognition_via_Scene-Aware_Prompt_Tuning_CVPR_2026_paper.pdf\" rel=\"noopener noreferrer\">EfficientVPR: Toward Efficient Visual Place Recognition via Scene-Aware Prompt Tuning and Adaptive Feature Enhancement</a>、（3）<a target=\"_blank\" href=\"https://openaccess.thecvf.com/content/CVPR2026/papers/An_Parameterized_Prompt_for_Incremental_Object_Detection_CVPR_2026_paper.pdf\" rel=\"noopener noreferrer\">Parameterized Prompt for Incremental Object Detection</a>、（4）<a target=\"_blank\" href=\"https://openaccess.thecvf.com/content/CVPR2026F/papers/Ma_Distilling_Out-of-Distribution_Knowledge_from_Large_Language_Models_for_CLIP_Generalization_CVPRF_2026_paper.pdf\" rel=\"noopener noreferrer\">Distilling Out-of-Distribution Knowledge from Large Language Models for CLIP Generalization</a>（Findings Workshop）。祝贺嘉瑞、雯婧、梓嘉、骐骥！"
   },
   {
-    "more": false,
+    "more": true,
     "html": "[2026.01] 3 papers accepted to ICLR 2026: (1) <a target=\"_blank\" href=\"https://openreview.net/pdf?id=fhVfyiiAqt\" rel=\"noopener noreferrer\">Point-UQ: An Uncertainty-Quantification Paradigm for Point Cloud Few-Shot Class Incremental Learning</a>, (2) <a target=\"_blank\" href=\"https://openreview.net/pdf?id=Xzcllrc6gb\" rel=\"noopener noreferrer\">Quantized Visual Geometry Grounded Transformer</a>, (3) <a target=\"_blank\" href=\"https://openreview.net/pdf?id=4TAG3aQljJ\" rel=\"noopener noreferrer\">QuantSparse: Comprehensively Compressing Video Diffusion Transformer with Model Quantization and Attention Sparsification</a>. Congrats Xiangqi and Weilun!",
     "html_zh": "[2026.01] 3篇论文被接收于 ICLR 2026：（1）<a target=\"_blank\" href=\"https://openreview.net/pdf?id=fhVfyiiAqt\" rel=\"noopener noreferrer\">Point-UQ: An Uncertainty-Quantification Paradigm for Point Cloud Few-Shot Class Incremental Learning</a>、（2）<a target=\"_blank\" href=\"https://openreview.net/pdf?id=Xzcllrc6gb\" rel=\"noopener noreferrer\">Quantized Visual Geometry Grounded Transformer</a>、（3）<a target=\"_blank\" href=\"https://openreview.net/pdf?id=4TAG3aQljJ\" rel=\"noopener noreferrer\">QuantSparse: Comprehensively Compressing Video Diffusion Transformer with Model Quantization and Attention Sparsification</a>。祝贺祥琦、伟伦！"
   },

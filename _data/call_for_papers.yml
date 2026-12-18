@@ -8,12 +8,12 @@
   deadline: "2027-01-20"
   locales:
     en:
-      title: "Call for Conference Papers"
+      title: "Conference CFP"
       summary: "Continual & Adaptive Medical AI"
       topic: "Continual and Adaptive Learning for Biomedical Signals and Medical AI"
       description: "We welcome submissions on continual and adaptive learning for biomedical signals, medical AI, affective BCIs, and EEG, including cross-subject and cross-session generalization, personalization, and trustworthy medical AI."
-      deadline_label: "Deadline:"
-      deadline_display: "20 Jan 2027"
+      deadline_label: "Due"
+      deadline_display: "2027-01-20"
       link_label: "Track details & submission"
     zh-CN:
       title: "会议征稿"
@@ -21,7 +21,7 @@
       topic: "面向生物医学信号与医疗人工智能的持续与自适应学习"
       description: "欢迎投稿持续学习与自适应学习在生物医学信号、医疗人工智能、情感脑机接口及脑电分析中的相关研究，包括跨被试与跨会话泛化、个性化适应和可信医疗人工智能等方向。"
       deadline_label: "截稿日期："
-      deadline_display: "2027年1月20日"
+      deadline_display: "2027-01-20"
       link_label: "专题详情与投稿说明"
 
 - active: true
@@ -30,12 +30,12 @@
   deadline: "2027-05-18"
   locales:
     en:
-      title: "Call for Journal Papers"
+      title: "Journal CFP"
       summary: "World Models & Continual Learning"
       topic: "Integrating world models and continual learning for long-term robot autonomy"
       description: "We welcome research connecting world models and continual learning for robot perception, planning, and control, with a clear focus on adaptation, knowledge retention, or long-term autonomy."
-      deadline_label: "Deadline:"
-      deadline_display: "18 May 2027"
+      deadline_label: "Due"
+      deadline_display: "2027-05-18"
       link_label: "Topic details & submission"
     zh-CN:
       title: "期刊征稿"
@@ -43,5 +43,5 @@
       topic: "融合世界模型与持续学习，实现机器人长期自主运行"
       description: "欢迎投稿世界模型与持续学习在机器人感知、规划和控制中的相关研究，重点关注环境适应、知识保持与长期自主运行。"
       deadline_label: "截稿日期："
-      deadline_display: "2027年5月18日"
+      deadline_display: "2027-05-18"
       link_label: "专题详情与投稿说明"
