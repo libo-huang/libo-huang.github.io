@@ -1,6 +1,11 @@
 [
   {
     "more": false,
+    "html": "[2026.12] 1 paper accepted to ICLR 2027: <a target=\"_blank\" href=\"https://github.com/lixiangqi707/OIF\" rel=\"noopener noreferrer\">When Debiasing Relocates Shortcuts: Orthogonal Interaction Fine-Tuning for 3D Large Multimodal Models</a>. Congrats Xiangqi!",
+    "html_zh": "[2026.12] 1篇论文被接收于 ICLR 2027：<a target=\"_blank\" href=\"https://github.com/lixiangqi707/OIF\" rel=\"noopener noreferrer\">When Debiasing Relocates Shortcuts: Orthogonal Interaction Fine-Tuning for 3D Large Multimodal Models</a>。祝贺祥琦！"
+  },
+  {
+    "more": false,
     "html": "[2026.12] Co-organized the IEEE CBMS 2027 Special Track on <a href=\"https://cbms2027-cal-bci.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">Continual and Adaptive Learning for Biomedical Signals and Medical AI</a>. Submissions are welcome! Deadline: <strong>20 January 2027</strong>.",
     "html_zh": "[2026.12] 联合组织 IEEE CBMS 2027 专题“<a href=\"https://cbms2027-cal-bci.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">面向生物医学信号与医疗人工智能的持续与自适应学习</a>”，欢迎投稿！截稿日期：<strong>2027年1月20日</strong>。"
   },
